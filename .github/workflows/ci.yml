@@ -5,3 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Hello"
+  second:
+    needs: hello
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Second"
+

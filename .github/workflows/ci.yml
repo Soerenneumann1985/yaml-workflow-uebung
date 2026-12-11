@@ -8,7 +8,7 @@ jobs:
   second:
     needs: hello
     runs-on: ubuntu-latest
-   steps:
+    steps:
       - run: echo "Second"
   third:
     if: github.ref == 'refs/heads/main'

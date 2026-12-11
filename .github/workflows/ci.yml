@@ -15,4 +15,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Main"
+  fourth:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python --version
 

@@ -10,4 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Second"
+  third:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Main"
 
